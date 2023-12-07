@@ -2,6 +2,7 @@
 
 >**VirtualWorldInteractive.Engineering**
 
+> > * AIUtilities
 > > * GameObjectUtilities
 > > * TransformUtilities
 > > * MathUtilities
