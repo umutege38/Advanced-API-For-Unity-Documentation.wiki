@@ -1,6 +1,6 @@
 **API Structure**
 
-[**VirtualWorldInteractive.Engineering**](https://github.com/umutege38/Advanced-API-For-Unity-Documentation/wiki/VirtualWorldInteractive.Engineering)
+>**VirtualWorldInteractive.Engineering**
 
 > > * GameObjectUtilities
 > > * TransformUtilities
