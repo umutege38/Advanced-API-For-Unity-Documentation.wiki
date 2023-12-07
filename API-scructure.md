@@ -1,4 +1,0 @@
-**VirtualWorldInteractive.Engineering**
-
-* GameObjectUtilities
-* TransformUtilities
